@@ -46,7 +46,7 @@ export default function ProductCard({ product }: { product: Product }) {
         </button>
         <Link href={`/shop/${product.slug}/`} aria-label={product.name}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={product.image} alt={`${product.name} in ${product.color.name}`} loading="lazy" />
+          <img src={product.image} alt={`${product.name} in ${product.color.name}`} loading="lazy" decoding="async" />
         </Link>
         <button className="btn btn-primary btn-sm quick-add" onClick={quickAdd}>
           <ShoppingBag size={15} /> Quick add · {product.sizes.includes("M") ? "M" : product.sizes[0]}

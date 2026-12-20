@@ -58,7 +58,7 @@ export default function MuseReels() {
             aria-label={`Watch reel: ${REEL_TITLES[p.slug] ?? p.name}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.image} alt={`${REEL_TITLES[p.slug] ?? p.name} look`} loading="lazy" />
+            <img src={p.image} alt={`${REEL_TITLES[p.slug] ?? p.name} look`} loading="lazy" decoding="async" />
             <span className="reel-grad" aria-hidden="true" />
             <span
               style={{
@@ -90,7 +90,7 @@ export default function MuseReels() {
                 <X size={18} />
               </button>
             </div>
-            <video className="reel-modal-video" src={asset("/videos/muse-reel.mp4")} poster={open.image} autoPlay muted loop playsInline style={{ marginTop: 16 }} />
+            <video className="reel-modal-video" src={asset("/videos/muse-reel.mp4")} poster={open.image} preload="none" autoPlay muted loop playsInline style={{ marginTop: 16 }} />
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 16, gap: 12, flexWrap: "wrap" }}>
               <div>
                 <strong style={{ fontSize: 17 }}>{open.name}</strong>

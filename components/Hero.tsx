@@ -29,10 +29,20 @@ export default function Hero() {
 
   return (
     <section className="hero" ref={rootRef} aria-label="Lakshmi Kurti Collection — new season">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        className="hero-fallback"
+        src={asset("/images/hero-fallback.webp")}
+        alt=""
+        aria-hidden="true"
+        fetchPriority="high"
+        decoding="async"
+      />
       <video
         className="hero-video"
         src={asset("/videos/hero-loop.mp4")}
-        poster={asset("/images/hero-fallback.jpg")}
+        poster={asset("/images/hero-fallback.webp")}
+        preload="metadata"
         autoPlay
         muted
         loop

@@ -21,15 +21,14 @@ import Reveal from "@/components/Reveal";
 import TryTheLook from "@/components/TryTheLook";
 import PickKurti from "@/components/PickKurti";
 import Rail from "@/components/Rail";
-import FilmSection from "@/components/FilmSection";
 import MuseReels from "@/components/MuseReels";
 import CartPill from "@/components/CartPill";
 
 const categoryImages: Record<Category, string> = {
-  "Daily Wear": asset("/images/products/mustard-front.jpg"),
-  Printed: asset("/images/products/royal-blue.jpg"),
-  Festive: asset("/images/products/ivory-front.jpg"),
-  Straight: asset("/images/products/meera-front.jpg"),
+  "Daily Wear": asset("/images/products/mustard-front.webp"),
+  Printed: asset("/images/products/royal-blue.webp"),
+  Festive: asset("/images/products/ivory-front.webp"),
+  Straight: asset("/images/products/meera-front.webp"),
 };
 
 const categoryNotes: Record<Category, string> = {
@@ -69,7 +68,7 @@ export default function HomePage() {
                 <Link href={`/shop/?category=${encodeURIComponent(cat)}`} className="arch-card">
                   <span className="arch-frame">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={categoryImages[cat]} alt={`${cat} kurtis`} loading="lazy" />
+                    <img src={categoryImages[cat]} alt={`${cat} kurtis`} loading="eager" fetchPriority="high" decoding="async" />
                   </span>
                   <h3>{cat}</h3>
                   <span>{categoryNotes[cat]}</span>
@@ -103,14 +102,13 @@ export default function HomePage() {
         </p>
         <div className="snap-row">
           {worn.map((p) => (
-            <div key={p.slug} style={{ width: 272 }}>
+            <div key={p.slug} className="worn-card-wrap">
               <ProductCard product={p} />
             </div>
           ))}
         </div>
       </section>
 
-      <FilmSection />
       <MuseReels />
 
       {/* Story split */}
@@ -118,7 +116,7 @@ export default function HomePage() {
         <div className="split">
           <Reveal className="split-media">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset("/images/story.jpg")} alt="Inside the Lakshmi Kurti Collection atelier in Surat" loading="lazy" />
+            <img src={asset("/images/story.webp")} alt="Inside the Lakshmi Kurti Collection atelier in Surat" loading="lazy" decoding="async" />
           </Reveal>
           <Reveal className="split-copy" delay={0.1}>
             <span className="eyebrow">From our atelier</span>
@@ -242,7 +240,7 @@ export default function HomePage() {
           </Reveal>
           <Reveal className="visit-media" delay={0.1}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset("/images/showroom.jpg")} alt="Inside the Lakshmi Kurti Collection showroom, Surat" loading="lazy" />
+            <img src={asset("/images/showroom.webp")} alt="Inside the Lakshmi Kurti Collection showroom, Surat" loading="lazy" decoding="async" />
           </Reveal>
         </div>
       </section>

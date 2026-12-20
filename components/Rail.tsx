@@ -59,6 +59,7 @@ export default function Rail() {
                   src={p.image}
                   alt={`${p.name} hanging on the rail`}
                   loading="lazy"
+                  decoding="async"
                   style={{ animationDelay: `${(i % 6) * 0.45}s` }}
                 />
                 <h4>{p.name}</h4>

@@ -53,7 +53,7 @@ export default function PickKurti() {
                 {p.color.name}
               </p>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={p.image} alt={`${p.name} in ${p.color.name}`} loading="lazy" />
+              <img src={p.image} alt={`${p.name} in ${p.color.name}`} loading="lazy" decoding="async" />
               <div className="pick-foot">
                 <span style={{ fontWeight: 800, fontSize: 16 }}>{inr(p.price)}</span>
                 <button

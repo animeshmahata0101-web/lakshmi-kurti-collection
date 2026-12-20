@@ -27,7 +27,7 @@ export default function ProductGallery({
           </span>
         )}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={current} alt={alt} />
+        <img src={current} alt={alt} fetchPriority="high" decoding="async" />
       </div>
       {images.length > 1 && (
         <div className="detail-thumbs" role="group" aria-label="Product views">
@@ -41,7 +41,7 @@ export default function ProductGallery({
               aria-pressed={i === active}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={src} alt="" />
+              <img src={src} alt="" loading="lazy" decoding="async" />
             </button>
           ))}
         </div>

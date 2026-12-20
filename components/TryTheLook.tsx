@@ -88,7 +88,7 @@ export default function TryTheLook() {
                 >
                   <span className="look-num">{String(i + 1).padStart(2, "0")} · {p.color.name}</span>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.image} alt={`${p.name} styled look`} loading="lazy" />
+                  <img src={p.image} alt={`${p.name} styled look`} loading="lazy" decoding="async" />
                 </button>
               ))}
             </div>

@@ -38,8 +38,8 @@ export const products: Product[] = [
     description:
       "Our most-loved everyday silhouette: a straight kurti in breathable pure cotton with tonal chikankari embroidery, matching wide-leg pants and a tasseled dupatta.",
     care: "Machine wash cold, gentle cycle. Do not bleach. Line dry in shade.",
-    image: img("meera-front.jpg"),
-    gallery: [img("meera-front.jpg"), img("meera-back.jpg")],
+    image: img("meera-front.webp"),
+    gallery: [img("meera-front.webp"), img("meera-back.webp")],
   },
   {
     slug: "nandini-printed-kurti",
@@ -55,7 +55,7 @@ export const products: Product[] = [
     description:
       "A relaxed straight kurti with a notched neckline, three-quarter sleeves and intricate floral embroidery down the yoke and cuffs.",
     care: "Hand wash separately for the first wash. Line dry in shade.",
-    image: img("royal-blue.jpg"),
+    image: img("royal-blue.webp"),
   },
   {
     slug: "anokhi-chikankari-kurti",
@@ -72,7 +72,7 @@ export const products: Product[] = [
     description:
       "Hand-embroidered chikankari across the yoke, sleeves and palazzo hem with delicate tonal threadwork. Effortless with silver jhumkas.",
     care: "Dry clean recommended. If washing, turn inside out and use cold water.",
-    image: img("ivory-front.jpg"),
+    image: img("ivory-front.webp"),
   },
   {
     slug: "saanvi-a-line-kurti",
@@ -88,7 +88,7 @@ export const products: Product[] = [
     description:
       "Light cotton with a notched neckline, framed floral embroidery on the yoke and scattered motifs down the front. The kind of kurti you reach for without thinking.",
     care: "Machine wash cold. Tumble dry low.",
-    image: img("olive-lime.jpg"),
+    image: img("olive-lime.webp"),
   },
   {
     slug: "radha-bandhani-kurti",
@@ -105,7 +105,7 @@ export const products: Product[] = [
     description:
       "A festive long silhouette with a scalloped V neckline, flared cuffs and matching scarf detail. Back in stock by popular demand.",
     care: "Dry clean only.",
-    image: img("maroon-scallop.jpg"),
+    image: img("maroon-scallop.webp"),
   },
   {
     slug: "ira-mul-cotton-kurti",
@@ -120,8 +120,8 @@ export const products: Product[] = [
     description:
       "Our lightest cotton kurti set: soft mul cotton with rich paisley embroidery at the yoke, back motif and matching wide-leg palazzo.",
     care: "Hand wash cold. Line dry.",
-    image: img("mustard-front.jpg"),
-    gallery: [img("mustard-front.jpg"), img("mustard-back.jpg")],
+    image: img("mustard-front.webp"),
+    gallery: [img("mustard-front.webp"), img("mustard-back.webp")],
   },
   {
     slug: "jui-hand-block-kurti",
@@ -137,7 +137,7 @@ export const products: Product[] = [
     description:
       "Rich teal cotton featuring intricate hand-guided paisley embroidery accented with tiny light-catching sequins along the notched neckline.",
     care: "Hand wash separately. Iron on reverse.",
-    image: img("deep-teal.jpg"),
+    image: img("deep-teal.webp"),
   },
   {
     slug: "tara-straight-kurti",
@@ -152,12 +152,12 @@ export const products: Product[] = [
     description:
       "A timeless straight black kurti paired with matching embroidered palazzo pants. Office to evening celebration without a second thought.",
     care: "Machine wash cold with like colours.",
-    image: img("black-front.jpg"),
+    image: img("black-front.webp"),
     gallery: [
-      img("black-front.jpg"),
-      img("black-portrait.jpg"),
-      img("black-back.jpg"),
-      img("black-yoke.jpg"),
+      img("black-front.webp"),
+      img("black-portrait.webp"),
+      img("black-back.webp"),
+      img("black-yoke.webp"),
     ],
   },
   {
@@ -174,8 +174,8 @@ export const products: Product[] = [
     description:
       "A festive statement in rich wine with delicate yoke embroidery, a back motif and subtle sequin highlights down the kurti and palazzo.",
     care: "Dry clean only.",
-    image: img("wine-front.jpg"),
-    gallery: [img("wine-front.jpg"), img("wine-back.jpg")],
+    image: img("wine-front.webp"),
+    gallery: [img("wine-front.webp"), img("wine-back.webp")],
   },
   {
     slug: "sita-angrakha-kurti",
@@ -192,7 +192,7 @@ export const products: Product[] = [
     description:
       "Vibrant saffron cotton embroidered at the yoke, sleeves and corner motifs. Comfortable enough for all-day wear and sunlit festivities.",
     care: "Machine wash cold. Do not wring.",
-    image: img("saffron-front.jpg"),
+    image: img("saffron-front.webp"),
   },
   {
     slug: "gauri-printed-kurti",
@@ -208,7 +208,7 @@ export const products: Product[] = [
     description:
       "A luminous rani pink kurti featuring a scalloped V neckline, matching collar scarf and delicate scalloped side slits.",
     care: "Machine wash cold. Line dry in shade.",
-    image: img("rani-pink.jpg"),
+    image: img("rani-pink.webp"),
   },
   {
     slug: "devika-chanderi-kurti",
@@ -224,8 +224,8 @@ export const products: Product[] = [
     description:
       "Our signature pastel festive set: a lavender chikankari kurti with matching embroidered palazzo and a delicate lace-bordered dupatta.",
     care: "Dry clean only. Store folded with a muslin layer.",
-    image: img("lavender-front.jpg"),
-    gallery: [img("lavender-front.jpg"), img("lavender-back.jpg")],
+    image: img("lavender-front.webp"),
+    gallery: [img("lavender-front.webp"), img("lavender-back.webp")],
   },
   {
     slug: "sky-chikankari-kurti",
@@ -242,8 +242,8 @@ export const products: Product[] = [
     description:
       "Light sky blue pure cotton covered in crisp tonal leaf-and-floral chikankari from neckline to hem. Ideal with white palazzos.",
     care: "Hand wash cold separately. Line dry in shade.",
-    image: img("sky-blue.jpg"),
-    gallery: [img("sky-blue.jpg"), img("sky-blue-yoke.jpg")],
+    image: img("sky-blue.webp"),
+    gallery: [img("sky-blue.webp"), img("sky-blue-yoke.webp")],
   },
   {
     slug: "emerald-chikankari-kurti",
@@ -259,7 +259,7 @@ export const products: Product[] = [
     description:
       "Rich bottle-emerald fabric with dense tonal paisley work and subtle shimmer sequins across the yoke and sleeves.",
     care: "Dry clean recommended.",
-    image: img("emerald-green.jpg"),
+    image: img("emerald-green.webp"),
   },
   {
     slug: "blush-chikankari-kurti",
@@ -275,7 +275,7 @@ export const products: Product[] = [
     description:
       "Pastel blush pink pure cotton tailored in a relaxed straight fit with matching embroidered palazzos and back motif.",
     care: "Machine wash cold, gentle cycle. Line dry in shade.",
-    image: img("blush-pink.jpg"),
+    image: img("blush-pink.webp"),
   },
   {
     slug: "aqua-chikankari-kurti",
@@ -291,7 +291,7 @@ export const products: Product[] = [
     description:
       "Soothing aqua-mint cotton with embroidered cuffs, back floral motif and matching wide-leg embroidered palazzo.",
     care: "Machine wash cold, gentle cycle. Line dry in shade.",
-    image: img("aqua-mint.jpg"),
+    image: img("aqua-mint.webp"),
   },
 ];
 
