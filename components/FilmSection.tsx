@@ -7,9 +7,9 @@ import { asset } from "@/lib/base";
 import Reveal from "./Reveal";
 
 const FILMS = [
-  { label: "The Showroom", src: "/videos/drape-film.mp4", poster: "/images/showroom.svg" },
-  { label: "Festive Light", src: "/videos/hero-loop.mp4", poster: "/images/lookbook.svg" },
-  { label: "The Atelier", src: "/videos/drape-film.mp4", poster: "/images/story.svg" },
+  { label: "The Showroom", src: "/videos/drape-film.mp4", poster: "/images/showroom.jpg" },
+  { label: "Festive Light", src: "/videos/hero-loop.mp4", poster: "/images/lookbook.jpg" },
+  { label: "The Atelier", src: "/videos/drape-film.mp4", poster: "/images/story.jpg" },
 ] as const;
 
 export default function FilmSection() {

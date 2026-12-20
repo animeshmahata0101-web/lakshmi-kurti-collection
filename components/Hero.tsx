@@ -32,7 +32,7 @@ export default function Hero() {
       <video
         className="hero-video"
         src={asset("/videos/hero-loop.mp4")}
-        poster={asset("/images/hero-fallback.svg")}
+        poster={asset("/images/hero-fallback.jpg")}
         autoPlay
         muted
         loop

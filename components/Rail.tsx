@@ -6,7 +6,6 @@ import { ArrowRight, Plus } from "lucide-react";
 import { categories, products, type Category } from "@/data/products";
 import { useCart } from "@/lib/store";
 import { inr } from "@/lib/whatsapp";
-import { asset } from "@/lib/base";
 import Reveal from "./Reveal";
 
 export default function Rail() {
@@ -57,7 +56,7 @@ export default function Rail() {
               <article className="rail-item" key={p.slug}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={asset(`/images/cutouts/${p.slug}.svg`)}
+                  src={p.image}
                   alt={`${p.name} hanging on the rail`}
                   loading="lazy"
                   style={{ animationDelay: `${(i % 6) * 0.45}s` }}

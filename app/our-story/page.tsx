@@ -23,7 +23,7 @@ export default function StoryPage() {
         </p>
         <Reveal className="story-hero-img">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset("/images/story.svg")} alt="Inside the Lakshmi Kurti Collection atelier in Surat" />
+          <img src={asset("/images/story.jpg")} alt="Inside the Lakshmi Kurti Collection atelier in Surat" />
         </Reveal>
       </section>
 
@@ -116,7 +116,7 @@ export default function StoryPage() {
             style={{ marginTop: "clamp(48px,7vw,84px)" }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset("/images/lookbook.svg")} alt="" aria-hidden="true" loading="lazy" />
+            <img src={asset("/images/lookbook.jpg")} alt="" aria-hidden="true" loading="lazy" />
             <div className="lookbook-inner">
               <span className="eyebrow light">Visit the showroom</span>
               <h2>Come, try it on in person</h2>

@@ -4,7 +4,6 @@ import { Plus } from "lucide-react";
 import { products } from "@/data/products";
 import { useCart } from "@/lib/store";
 import { inr } from "@/lib/whatsapp";
-import { asset } from "@/lib/base";
 import Reveal from "./Reveal";
 
 const PALETTE: { bg: string; dark: boolean }[] = [
@@ -32,7 +31,7 @@ export default function PickKurti() {
           <span className="eyebrow">Swipe the row</span>
           <h2 id="pick-heading">Pick a Kurti</h2>
         </div>
-        <p>Twelve silhouettes, twelve colours. Tap the kurti, drop it into your bag.</p>
+        <p>{products.length} silhouettes & colours. Tap a kurti, drop it into your bag.</p>
       </Reveal>
 
       <div className="snap-row" style={{ paddingTop: 18 }}>
@@ -54,7 +53,7 @@ export default function PickKurti() {
                 {p.color.name}
               </p>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={asset(`/images/cutouts/${p.slug}.svg`)} alt={`${p.name} in ${p.color.name}`} loading="lazy" />
+              <img src={p.image} alt={`${p.name} in ${p.color.name}`} loading="lazy" />
               <div className="pick-foot">
                 <span style={{ fontWeight: 800, fontSize: 16 }}>{inr(p.price)}</span>
                 <button

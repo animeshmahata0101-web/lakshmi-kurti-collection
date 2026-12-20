@@ -6,6 +6,7 @@ import { getProduct, products } from "@/data/products";
 import { inr } from "@/lib/whatsapp";
 import ProductCard from "@/components/ProductCard";
 import ProductDetail from "@/components/ProductDetail";
+import ProductGallery from "@/components/ProductGallery";
 import Reveal from "@/components/Reveal";
 
 export function generateStaticParams() {
@@ -58,14 +59,12 @@ export default async function ProductPage({
       </nav>
 
       <div className="detail-grid">
-        <Reveal className="detail-media">
-          {product.badge && (
-            <span className={`badge ${product.badge === "New" ? "new" : product.badge === "Bestseller" ? "bestseller" : ""}`}>
-              {product.badge}
-            </span>
-          )}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={product.image} alt={`${product.name} in ${product.color.name}`} />
+        <Reveal>
+          <ProductGallery
+            images={product.gallery ?? [product.image]}
+            alt={`${product.name} in ${product.color.name}`}
+            badge={product.badge}
+          />
         </Reveal>
         <ProductDetail product={product} />
       </div>

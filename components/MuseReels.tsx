@@ -16,10 +16,10 @@ const REEL_SLUGS = [
 ];
 
 const REEL_TITLES: Record<string, string> = {
-  "meera-straight-cotton-kurti": "Maroon Temple Morning",
-  "devika-chanderi-kurti": "Midnight Zari",
+  "meera-straight-cotton-kurti": "Rust Maroon Chikankari",
+  "devika-chanderi-kurti": "Lavender Chikankari",
   "anokhi-chikankari-kurti": "Ivory Chikankari",
-  "radha-bandhani-kurti": "Bandhani Gold",
+  "radha-bandhani-kurti": "Deep Maroon Scallop",
 };
 
 export default function MuseReels() {

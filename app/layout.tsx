@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: site.name,
     description: site.description,
     type: "website",
-    images: [asset("/images/lookbook.svg")],
+    images: [asset("/images/lookbook.jpg")],
   },
   icons: { icon: asset("/favicon.svg") },
 };
