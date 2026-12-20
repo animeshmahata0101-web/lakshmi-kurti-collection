@@ -156,6 +156,12 @@ PRODUCTS = [
 for slug, base, kind, accent, neck, extra in PRODUCTS:
     product_svg(slug, base, kind, accent, neck, **extra)
 
+# Transparent kurti cutouts (for rail / look cards)
+os.makedirs(f"{ROOT}/cutouts", exist_ok=True)
+for slug, base, kind, accent, neck, extra in PRODUCTS:
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 -32 304 680">{hanger()}{kurti("c", base, kind, accent, neck, **extra)}</svg>"""
+    open(f"{ROOT}/cutouts/{slug}.svg", "w").write(svg)
+
 # ---------- Scene illustrations ----------
 def scene_hero():
     silk = "".join(

@@ -1,13 +1,29 @@
 import Link from "next/link";
-import { ArrowRight, Clock, Leaf, MapPin, RotateCcw, Scissors, ShoppingBag, Star, Truck } from "lucide-react";
+import {
+  ArrowRight,
+  Clock,
+  Leaf,
+  MapPin,
+  RotateCcw,
+  Scissors,
+  ShoppingBag,
+  Star,
+  Truck,
+} from "lucide-react";
 import { products, categories, type Category } from "@/data/products";
 import { testimonials } from "@/data/testimonials";
 import { showroomMapUrl, site } from "@/data/site";
+import { asset } from "@/lib/base";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import ProductCard from "@/components/ProductCard";
 import Reveal from "@/components/Reveal";
-import { asset } from "@/lib/base";
+import TryTheLook from "@/components/TryTheLook";
+import PickKurti from "@/components/PickKurti";
+import Rail from "@/components/Rail";
+import FilmSection from "@/components/FilmSection";
+import MuseReels from "@/components/MuseReels";
+import CartPill from "@/components/CartPill";
 
 const categoryImages: Record<Category, string> = {
   "Daily Wear": asset("/images/products/ira-mul-cotton-kurti.svg"),
@@ -16,61 +32,86 @@ const categoryImages: Record<Category, string> = {
   Straight: asset("/images/products/meera-straight-cotton-kurti.svg"),
 };
 
+const categoryNotes: Record<Category, string> = {
+  "Daily Wear": "All-day ease",
+  Printed: "Hand-block stories",
+  Festive: "Zari light",
+  Straight: "Clean lines",
+};
+
 export default function HomePage() {
-  const newArrivals = products.filter((p) => p.badge === "New" || p.badge === "Bestseller").slice(0, 4);
-  const bestsellers = products.filter((p) => p.badge === "Bestseller" || p.badge === "Restocked").slice(0, 4);
+  const worn = [...products]
+    .sort((a, b) => Number(b.badge != null) - Number(a.badge != null))
+    .slice(0, 8);
 
   return (
     <>
       <Hero />
       <Marquee />
 
-      {/* Categories */}
+      {/* Four moods — arch cards */}
       <section className="section-pad container" aria-labelledby="cat-heading">
         <Reveal className="section-head">
           <div>
-            <span className="eyebrow">Shop by mood</span>
-            <h2 id="cat-heading">Find your everyday<br />silhouette</h2>
+            <span className="eyebrow">The Lakshmi archive</span>
+            <h2 id="cat-heading">Four Moods. Timeless Cotton.</h2>
           </div>
-          <p>Four small collections, one promise — pure cotton that breathes through Surat summers and festive evenings alike.</p>
+          <p>
+            Woven by hand, worn for a lifetime. Four small collections — from quiet
+            mornings to festive evenings.
+          </p>
         </Reveal>
-        <div className="cat-grid">
+        <div className="arch-grid">
           {categories
             .filter((c): c is Category => c !== "All")
             .map((cat, i) => (
               <Reveal key={cat} delay={i * 0.08}>
-                <Link href={`/shop/?category=${encodeURIComponent(cat)}`} className="cat-card">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={categoryImages[cat]} alt={`${cat} kurtis`} loading="lazy" />
-                  <span className="cat-label">
-                    <h3>{cat}</h3>
-                    <span>{products.filter((p) => p.category === cat).length} styles</span>
+                <Link href={`/shop/?category=${encodeURIComponent(cat)}`} className="arch-card">
+                  <span className="arch-frame">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={categoryImages[cat]} alt={`${cat} kurtis`} loading="lazy" />
                   </span>
+                  <h3>{cat}</h3>
+                  <span>{categoryNotes[cat]}</span>
                 </Link>
               </Reveal>
             ))}
         </div>
       </section>
 
-      {/* New arrivals */}
-      <section className="container" style={{ paddingBottom: "clamp(64px,9vw,120px)" }} aria-labelledby="new-heading">
+      <TryTheLook />
+      <PickKurti />
+      <Rail />
+
+      {/* Worn in light — horizontal muse row */}
+      <section className="container" style={{ paddingBottom: "clamp(64px,9vw,120px)" }} aria-labelledby="worn-heading">
         <Reveal className="section-head">
           <div>
-            <span className="eyebrow">Just landed</span>
-            <h2 id="new-heading">New arrivals</h2>
+            <span className="eyebrow">The muse arc</span>
+            <h2 id="worn-heading">Draped in devotion. Worn in light.</h2>
           </div>
-          <Link href="/shop/" className="btn btn-outline btn-sm">
-            View all <ArrowRight size={15} />
-          </Link>
+          <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+            <CartPill />
+            <Link href="/shop/" className="btn btn-outline btn-sm">
+              Shop the rail <ArrowRight size={15} />
+            </Link>
+          </div>
         </Reveal>
-        <div className="grid-products">
-          {newArrivals.map((p, i) => (
-            <Reveal key={p.slug} delay={(i % 4) * 0.07}>
+        <p style={{ color: "var(--muted)", maxWidth: "62ch", margin: "-18px 0 26px" }}>
+          Twelve silks of the old atelier floor — chikankari, bandhani, hand-block —
+          photographed as they are meant to be worn. Pause on a drape, add it to your cart.
+        </p>
+        <div className="snap-row">
+          {worn.map((p) => (
+            <div key={p.slug} style={{ width: 272 }}>
               <ProductCard product={p} />
-            </Reveal>
+            </div>
           ))}
         </div>
       </section>
+
+      <FilmSection />
+      <MuseReels />
 
       {/* Story split */}
       <section className="container" style={{ paddingBottom: "clamp(64px,9vw,120px)" }} aria-labelledby="story-heading">
@@ -114,47 +155,6 @@ export default function HomePage() {
               Read our story <ArrowRight size={16} />
             </Link>
           </Reveal>
-        </div>
-      </section>
-
-      {/* Lookbook banner */}
-      <section className="container" style={{ paddingBottom: "clamp(64px,9vw,120px)" }} aria-label="Festive edit lookbook">
-        <Reveal>
-          <div className="lookbook-banner">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset("/images/lookbook.svg")} alt="" aria-hidden="true" loading="lazy" />
-            <div className="lookbook-inner">
-              <span className="eyebrow light">The festive edit</span>
-              <h2>Zari light,<br />cotton soft</h2>
-              <p>
-                Chikankari ivories, bandhani dots and midnight chanderi with woven gold —
-                festive pieces that stay light enough for a full day of celebrating.
-              </p>
-              <Link href="/shop/?category=Festive" className="btn btn-cream">
-                Explore festive <ArrowRight size={16} />
-              </Link>
-            </div>
-          </div>
-        </Reveal>
-      </section>
-
-      {/* Bestsellers */}
-      <section className="container" style={{ paddingBottom: "clamp(64px,9vw,120px)" }} aria-labelledby="best-heading">
-        <Reveal className="section-head">
-          <div>
-            <span className="eyebrow">Loved, restocked</span>
-            <h2 id="best-heading">Bestsellers & restocks</h2>
-          </div>
-          <Link href="/shop/" className="btn btn-outline btn-sm">
-            Shop all <ArrowRight size={15} />
-          </Link>
-        </Reveal>
-        <div className="grid-products">
-          {bestsellers.map((p, i) => (
-            <Reveal key={p.slug} delay={(i % 4) * 0.07}>
-              <ProductCard product={p} />
-            </Reveal>
-          ))}
         </div>
       </section>
 

@@ -11,10 +11,10 @@ export default function ShopPage() {
     <>
       <section className="page-hero container">
         <span className="eyebrow center">The Collection</span>
-        <h1>Everyday elegance,<br />in pure cotton</h1>
+        <h1>Every kurti,<br />on the rail.</h1>
         <p>
-          Small-batch kurtis from our Surat atelier. Pick your silhouette, choose your
-          size, and order in under a minute on WhatsApp.
+          Small-batch kurtis from our Surat atelier, hanging ready to wear. Pick your
+          silhouette, choose your size, and order in under a minute on WhatsApp.
         </p>
       </section>
       <ShopBrowser />
