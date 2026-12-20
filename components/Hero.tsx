@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import gsap from "gsap";
+import { asset } from "@/lib/base";
 
 const SilkDrape = dynamic(() => import("@/three/SilkDrape"), { ssr: false });
 
@@ -33,7 +34,7 @@ export default function Hero() {
   return (
     <section className="hero" ref={rootRef} aria-label="Lakshmi Kurti Collection — new season">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="hero-fallback" src="/images/hero-fallback.svg" alt="" aria-hidden="true" />
+      <img className="hero-fallback" src={asset("/images/hero-fallback.svg")} alt="" aria-hidden="true" />
       <SilkDrape />
       <div className="hero-veil" aria-hidden="true" />
 

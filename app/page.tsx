@@ -7,12 +7,13 @@ import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import ProductCard from "@/components/ProductCard";
 import Reveal from "@/components/Reveal";
+import { asset } from "@/lib/base";
 
 const categoryImages: Record<Category, string> = {
-  "Daily Wear": "/images/products/ira-mul-cotton-kurti.svg",
-  Printed: "/images/products/nandini-printed-kurti.svg",
-  Festive: "/images/products/anokhi-chikankari-kurti.svg",
-  Straight: "/images/products/meera-straight-cotton-kurti.svg",
+  "Daily Wear": asset("/images/products/ira-mul-cotton-kurti.svg"),
+  Printed: asset("/images/products/nandini-printed-kurti.svg"),
+  Festive: asset("/images/products/anokhi-chikankari-kurti.svg"),
+  Straight: asset("/images/products/meera-straight-cotton-kurti.svg"),
 };
 
 export default function HomePage() {
@@ -76,7 +77,7 @@ export default function HomePage() {
         <div className="split">
           <Reveal className="split-media">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/story.svg" alt="Inside the Lakshmi Kurti Collection atelier in Surat" loading="lazy" />
+            <img src={asset("/images/story.svg")} alt="Inside the Lakshmi Kurti Collection atelier in Surat" loading="lazy" />
           </Reveal>
           <Reveal className="split-copy" delay={0.1}>
             <span className="eyebrow">From our atelier</span>
@@ -121,7 +122,7 @@ export default function HomePage() {
         <Reveal>
           <div className="lookbook-banner">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/lookbook.svg" alt="" aria-hidden="true" loading="lazy" />
+            <img src={asset("/images/lookbook.svg")} alt="" aria-hidden="true" loading="lazy" />
             <div className="lookbook-inner">
               <span className="eyebrow light">The festive edit</span>
               <h2>Zari light,<br />cotton soft</h2>
@@ -241,7 +242,7 @@ export default function HomePage() {
           </Reveal>
           <Reveal className="visit-media" delay={0.1}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/showroom.svg" alt="Inside the Lakshmi Kurti Collection showroom, Surat" loading="lazy" />
+            <img src={asset("/images/showroom.svg")} alt="Inside the Lakshmi Kurti Collection showroom, Surat" loading="lazy" />
           </Reveal>
         </div>
       </section>

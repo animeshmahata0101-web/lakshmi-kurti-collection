@@ -1,3 +1,5 @@
+import { basePath } from "@/lib/base";
+
 export type Category = "Daily Wear" | "Printed" | "Festive" | "Straight";
 
 export type Product = {
@@ -19,7 +21,7 @@ export type Product = {
 
 // Placeholder catalogue for the demo. Swap names, prices and photos with the
 // real collection whenever it is ready.
-const img = (slug: string) => `/images/products/${slug}.svg`;
+const img = (slug: string) => `${basePath}/images/products/${slug}.svg`;
 
 export const products: Product[] = [
   {

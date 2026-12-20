@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CartDrawer from "@/components/CartDrawer";
 import SmoothScroll from "@/components/SmoothScroll";
+import { asset } from "@/lib/base";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -32,9 +33,9 @@ export const metadata: Metadata = {
     title: site.name,
     description: site.description,
     type: "website",
-    images: ["/images/lookbook.svg"],
+    images: [asset("/images/lookbook.svg")],
   },
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: asset("/favicon.svg") },
 };
 
 export default function RootLayout({
